@@ -1,6 +1,6 @@
 # jd-skills
 
-8 lean agent skills for Claude Code, Codex, Antigravity, and Gemini.
+7 lean agent skills for Claude Code, Codex, Antigravity, and Gemini.
 
 Every `SKILL.md` is capped at 60 lines by a validator script, with heavy detail tucked into `references/`. Your agents get repeatable workflows for SEO, media, support, research, and writing without burning context on bloated markdown.
 
@@ -16,7 +16,6 @@ Used every day to run three very different businesses:
 | :--- | :--- |
 | `media-studio` | Visuals, reference-anchored image gen, video hooks, loudness checks, and an independent 8.0/10 proof-sheet gate |
 | `demand-research` | Free social research across Reddit, YouTube, TikTok, Instagram, X, and LinkedIn plus low-KD keyword discovery |
-| `decision-brief` | Fast, live-verified trade-off calls with two-way vs one-way door checks, visual comparison matrices, and one clear pick |
 | `growth-experiments` | 4-line experiment contract, 60/40 exploit to explore split, post-publish compounding, and a 4-run kill switch |
 | `seo-playbook` | Shared Visibility OS loop for watch, triage, regression defense, AI Overview answers, and safe shipping |
 | `support-ops` | Evidence-first support triage and short, direct customer replies |

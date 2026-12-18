@@ -4,11 +4,9 @@ These are the exact agent skills I use every day across Claude Code, Codex, Anti
 
 I run a few very different products at the same time, mostly with agents doing the heavy lifting. [Speakmac](https://www.speakmac.app) is my local dictation and meeting app for Mac, Windows 11, and iPhone, pulling ~4,000 weekly update checks and 143k+ monthly Google Search impressions across English, German, and Japanese. [Orial](https://orial.events) is my AI photo booth and portrait kiosk app for iPad operators and retail venues, live on the App Store and cited in 8 of 10 tracked ChatGPT Search buyer queries. I also run [SK Spaces](https://skspaces.com), a residential interiors business with 500+ homes delivered over 18+ years, using these same skills for 3D visual pipelines, SEO, and Reels.
 
-When you bounce between native Mac apps, iPad booths, interiors, SEO, support, and video in the same afternoon, bloated skill folders rot fast. So I pruned everything down to 11 lean, cross-product skills. Every single `SKILL.md` is capped at 60 lines by a validator script, with heavy detail pushed into `references/`. Repo-specific facts stay inside each product repo.
+When you bounce between native Mac apps, iPad booths, interiors, SEO, support, and video in the same afternoon, bloated skill folders rot fast. So I pruned everything down to 8 lean, cross-product skills. Every single `SKILL.md` is capped at 60 lines by a validator script, with heavy detail pushed into `references/`. Repo-specific facts stay inside each product repo.
 
 ## What is inside
-
-### Cross-product spines (8 auto-loaded)
 
 | Skill | What it does |
 | :--- | :--- |
@@ -20,16 +18,6 @@ When you bounce between native Mac apps, iPad booths, interiors, SEO, support, a
 | `founder-voice` | Plain human writing rules and a 3-step pre-send gate to strip AI slop across emails, docs, and posts |
 | `voice-memos` | WAL-safe extraction and transcription straight from macOS Apple Voice Memos |
 | `catch-up` | Clean thread wrap-up, stray process cleanup, and open-loop check |
-
-### Manual meta skills (3 on-demand)
-
-Marked `disable-model-invocation: true` so they never burn context unless you call them.
-
-| Skill | What it does |
-| :--- | :--- |
-| `harden-repo` | Audit repeat agent mistakes and prose bloat, then replace enforceable rules with types, lints, scripts, or tests |
-| `interrogate` | Spawn independent adversarial reviews where only findings proven by running real code survive |
-| `reflect` | Mine a rough session for durable lessons and route them to concrete edits on existing skills |
 
 ## Install and sync
 

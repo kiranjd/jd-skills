@@ -1,6 +1,6 @@
 # jd-skills
 
-9 lean agent skills for Claude Code, Codex, Antigravity, and Gemini.
+8 lean agent skills for Claude Code, Codex, Antigravity, and Gemini.
 
 Every `SKILL.md` is capped at 60 lines by a validator script, with heavy detail tucked into `references/`. Your agents get repeatable workflows for SEO, media, support, research, and writing without burning context on bloated markdown.
 
@@ -21,7 +21,6 @@ Used every day to run three very different businesses:
 | `seo-playbook` | Shared Visibility OS loop for watch, triage, regression defense, AI Overview answers, and safe shipping |
 | `support-ops` | Evidence-first support triage and short, direct customer replies |
 | `founder-voice` | Plain human writing rules and a 3-step pre-send gate to strip AI slop across emails, docs, and posts |
-| `voice-memos` | WAL-safe extraction and transcription straight from macOS Apple Voice Memos |
 | `catch-up` | Clean thread wrap-up, stray process cleanup, and open-loop check |
 
 ## Install

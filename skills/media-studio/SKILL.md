@@ -11,7 +11,7 @@ Applies across all products (across your products). Project-specific brand skill
 
 - **Reference-anchored image gen/editing (NB3 layers, quota routing, clutter strips, mask swaps, Pass-1 anti-slop):** read [references/image-gen.md](references/image-gen.md).
 - **Video, hooks, flicker-free cuts, golden audio pool & loudness targets:** read [references/video-and-hooks.md](references/video-and-hooks.md).
-- **Sibling skills:** `demand-research` (`$0` trend/hook/audio discovery), `founder-voice` (captions/scripts/prose), `voice-memos` (founder VO), `growth-experiments` (60/40 scoring & compounding).
+- **Sibling skills:** `demand-research` (`$0` trend/hook/audio discovery), `founder-voice` (captions/scripts/prose), `growth-experiments` (60/40 scoring & compounding).
 
 ## 1. Visual & Typographic Restraint
 
